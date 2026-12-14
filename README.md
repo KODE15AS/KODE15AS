@@ -58,7 +58,7 @@ graph TD
 
     SIK --> FG["fortigate<br/>brannmur"]
     SIK --> DNS["deploi-dns<br/>DNS"]
-    SIK --> WG["web-gateway<br/>ruting/TLS"]
+    SIK --> WG["rutr-gateway<br/>Nord-Sør og Øst-Vest"]
     SIK --> WIFI["wifiomada<br/>wifi-radiolag"]
     SIK --> EPOST["epost<br/>posttransport"]
 
@@ -72,7 +72,7 @@ graph TD
 Dette er ikke et konsept — det er produksjonen vår:
 
 - **[kode15.app](https://kode15.app)** — startsiden vår, servert av denne
-  drengen. Derfra: **[web-gateway.kode15.app](https://web-gateway.kode15.app)**
+  drengen. Derfra: **[rutr-gateway.kode15.app](https://rutr-gateway.kode15.app)**
   — driftsstatus, live: hver drengr med status og sertifikater, generert
   automatisk hvert 10. minutt.
 - **[fortigate.kode15.app](https://fortigate.kode15.app)** — se
