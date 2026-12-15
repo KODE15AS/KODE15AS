@@ -15,6 +15,18 @@
     gap: 20px; padding: 22px 32px; }
   .k-topp .k15-logo { height: 58px; }
   .k-smuler-rad { max-width: 960px; margin: 0 auto; padding: 16px 20px 0; }
+  /* Gaffelen først i brødsmulene: to veier hit (kode15.no og kode15.app)
+     som løper sammen i ett punkt. Samme løsning som i Kontakter. */
+  .k15-smuler .gaffel { display: inline-flex; flex-direction: column;
+    align-items: flex-end; font-size: 13px; line-height: 18px; }
+  .k15-smuler .gaffelstrek { width: 30px; height: 36px; flex: none;
+    margin: 0 -2px; color: var(--k15-noytralgraa); }
+  .k15-smuler .gaffelstrek path { fill: none; stroke: currentColor;
+    stroke-width: 1.5; stroke-linecap: round; transition: stroke .15s; }
+  .k15-smuler .gaffelstrek circle { fill: var(--k15-beige); }
+  .k15-smuler:has(.gaffel a:first-child:hover) .gaffelstrek path:nth-of-type(1),
+  .k15-smuler:has(.gaffel a:last-child:hover) .gaffelstrek path:nth-of-type(2) {
+    stroke: var(--k15-blaagraa-mork); stroke-width: 2; }
   .k-main { max-width: 960px; margin: 0 auto; padding: 28px 20px 64px; }
   .k-main .k15-kicker, .k-main h1 { text-align: center; }
   .k-intro { max-width: 640px; margin: 0 auto; text-align: center; color: var(--k15-tekst); }
@@ -136,8 +148,15 @@
 </header>
 <div class="k-smuler-rad">
   <nav class="k15-smuler" aria-label="Brødsmuler">
-    <a href="https://kode15.app">Startside</a>
-    <span class="skille">/</span>
+    <span class="gaffel" role="group" aria-label="To veier hit">
+      <a href="https://kode15.no">kode15.no</a>
+      <a href="https://kode15.app">kode15.app</a>
+    </span>
+    <svg class="gaffelstrek" viewBox="0 0 30 36" aria-hidden="true">
+      <path d="M1 9 C 15 9, 13 18, 27 18"/>
+      <path d="M1 27 C 15 27, 13 18, 27 18"/>
+      <circle cx="27" cy="18" r="2.5"/>
+    </svg>
     <span class="naa" aria-current="page">Wifi-signal</span>
   </nav>
 </div>

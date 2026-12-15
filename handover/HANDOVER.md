@@ -67,6 +67,12 @@ opptjente mandater, og ingenting har skjedd uten en commit.
       signalfargene (`--k15-signal-*`) fra webprofilen.
 - [x] DRENGR-menyen utvidet med deploi-dns og kontakter 15.12.2026
       (Jørns bestilling i rutr-gateway-chatten).
+- [x] Wifi-siden har eget navn fra 15.12.2026 (Jørn):
+      https://wifi.kode15.app. rutr-gateway sender navnet til `web/wifi/`
+      i denne containeren, og `kode15.app/wifi/` omdirigerer dit. Lenken i
+      DRENGR-menyen peker på det nye navnet. Siden har gaffel i
+      brødsmulene (kode15.no og kode15.app). `web/wifi/` er fortsatt en
+      kopi av `~/dev/WifiOmada/signal/www/`.
 
 ## Kjente forhold
 
