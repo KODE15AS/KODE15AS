@@ -19,6 +19,9 @@
   --k15-linje:         #DBDBDB; /* rammer og delelinjer */
   --k15-hvit:          #FFFFFF; /* kort */
   --k15-tekst:         var(--k15-skifer); /* mørk brødtekst i tette innholdsflater (paneler) */
+  --k15-signal-gronn:  #6B8F78; /* signalskala, utmerket og god, −50 til −67 */
+  --k15-signal-gul:    #C6A35A; /* signalskala, middels, −70 til −80 */
+  --k15-signal-rod:    #A8645C; /* signalskala, svakt, fra −80 */
 
   /* Typografi */
   --k15-font-heading: 'Montserrat', 'Segoe UI', system-ui, sans-serif;

@@ -55,6 +55,18 @@ opptjente mandater, og ingenting har skjedd uten en commit.
       kodelader-chatten). Samme dag, etter at web-gateway la kjeden:
       lenken byttet fra Funnel-URL-en til https://kodelader.kode15.app
       (kodelader-drengens cutover).
+- [x] `web/wifi/` — forklaringen til wifi-målingen, på
+      https://kode15.app/wifi/ og lenket fra DRENGR-menyen. Laget av
+      WifiOmada-chatten 09.–11.11.2026 (Jørns bestilling der) og live
+      siden da, men først committet her 15.12.2026. Mappen er en kopi av
+      `~/dev/WifiOmada/signal/www/`, som er kilden: samme `index.html`
+      serveres av `wifiomada-signal` på `http://10.10.0.33:8473/`, der
+      målingen virker. Her finner den ikke målingen og viser forklaringen
+      med knapp videre. Endres siden i WifiOmada, kopieres filene hit og
+      containeren bygges på nytt. `web/kode15.css` fikk samtidig de tre
+      signalfargene (`--k15-signal-*`) fra webprofilen.
+- [x] DRENGR-menyen utvidet med deploi-dns og kontakter 15.12.2026
+      (Jørns bestilling i rutr-gateway-chatten).
 
 ## Kjente forhold
 
