@@ -14,7 +14,10 @@
   .k-topp { display: flex; align-items: center; justify-content: space-between;
     gap: 20px; padding: 22px 32px; }
   .k-topp .k15-logo { height: 58px; }
-  .k-smuler-rad { max-width: 960px; margin: 0 auto; padding: 16px 20px 0; }
+  /* Full bredde, ellers krymper raden til innholdet og havner midtstilt
+     (body er en flex-kolonne). Brødsmulene skal stå til venstre. */
+  .k-smuler-rad { width: 100%; box-sizing: border-box; max-width: 960px;
+    margin: 0 auto; padding: 16px 20px 0; }
   /* Gaffelen først i brødsmulene: to veier hit (kode15.no og kode15.app)
      som løper sammen i ett punkt. Samme løsning som i Kontakter. */
   .k15-smuler .gaffel { display: inline-flex; flex-direction: column;
