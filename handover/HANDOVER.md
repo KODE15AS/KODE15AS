@@ -29,7 +29,7 @@ opptjente mandater, og ingenting har skjedd uten en commit.
 - [x] Handover-katalog og `.gitignore` på plass, 2026-10-14.
 - [x] Container-scaffold (norm «container»): `Dockerfile` (caddy:2-alpine,
       file-server) + `docker-compose.yml` som server `web/` statisk på
-      port **8101** (8100 viste seg opptatt av studio15-light-caddyen);
+      port **8101** (8100 viste seg opptatt av studio15-light-caddyen [repoet: Slettet 15 des 2026 v Jørn]);
       bundet 127.0.0.1 + Tailscale, medlem av `drengr-nett`. 2026-10-14.
 - [x] URL via `web-gateway`: **https://kode15as.kode15.app** etter
       drengr-URL-regelen (A-post i deploi-dns + Caddy-blokk), 2026-10-14.
