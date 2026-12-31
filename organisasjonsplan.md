@@ -104,9 +104,10 @@ graph TD
 
     SIK --> FG["fortigate<br/>brannmur"]
     SIK --> DNS["deploi-dns<br/>DNS"]
-    SIK --> WG["web-gateway<br/>ruting/TLS"]
+    SIK --> WG["rutr-gateway<br/>ruting/TLS"]
     SIK --> WIFI["wifiomada<br/>wifi-radiolag"]
     SIK --> EPOST["epost<br/>posttransport"]
+    SIK --> BIT["bitvordr<br/>hemmeligheter"]
 
     JOURNAL -.leverandører.- PG["postgres"]
     JOURNAL -.leverandører.- MINIO["MinIO"]
@@ -129,12 +130,14 @@ Eieren eier mandatene; beslutninger utenfor ethvert mandat løftes hit.
 | **Produktsjef** | Produktene og produktutviklingen | Planlagt |
 | **Salgssjef** | Salg og marked | Planlagt |
 
-Sikkerhetssjefen koordinerer i dag fem utførende drengir, som hver eier
+Sikkerhetssjefen koordinerer i dag seks utførende drengir, som hver eier
 sin fasit i sikkerhets- og eksponeringsarkitekturen: **fortigate**
-(porter, NAT, policy), **deploi-dns** (DNS-poster), **web-gateway**
-(navn, ruting, TLS), **wifiomada** (wifi-radiolaget) og **epost**
-(posttransporten — det kontrollerte sjokpunktet mot e-postserveren;
-ingen annen drengr snakker selv med den).
+(porter, NAT, policy), **deploi-dns** (DNS-poster), **rutr-gateway**
+(navn, ruting, TLS; het web-gateway til 13.12.2026), **wifiomada**
+(wifi-radiolaget), **epost** (posttransporten — det kontrollerte
+sjokpunktet mot e-postserveren; ingen annen drengr snakker selv med den)
+og **bitvordr** (veien hemmeligheter går fra Bitwarden Secrets Manager
+til drengene).
 
 Dagens produkt- og web-drengir (kodelader, studio15-flatene, elduro med
 flere) plasseres i linjen når Produktsjef og Salgssjef etableres — de
@@ -194,3 +197,11 @@ organisasjonsledd, men grunnfjellet linjen og staben står på.
    og journalføres likt; hver aktør har et mandat som opptjenes; eieren
    eier mandatene. «Mennesket har siste ordet — alltid» utgår som
    prinsipp; commit-invarianten består.
+
+### Senere endringer
+
+5. **Bitvordr står under Sikkerhetssjefen** (Jørn 31.12.2026).
+   Hemmelighetene er en del av angrepsflaten Sikkerhetssjefen har
+   tilsyn med, på linje med porter, navn og transport. Samme dag ble
+   web-gateway oppdatert til sitt nye navn rutr-gateway (omdøpt
+   13.12.2026).
